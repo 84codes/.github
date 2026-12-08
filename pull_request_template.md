@@ -4,7 +4,7 @@ _The problem and who has it, with a link to the source (issue, Slack thread, Sen
 
 ### WHAT is this pull request doing?
 
-_The approach and the decisions behind it: alternatives you rejected, what you deliberately left out, and any behaviour change a user or operator will notice. Don't walk through the diff file by file._
+_The approach and the decisions behind it: alternatives you rejected, what you deliberately left out, and any behavior change a user or operator will notice. Don't walk through the diff file by file._
 
 ### HOW was this pull request tested?
 
